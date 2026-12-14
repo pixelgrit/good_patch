@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:52:35.382Z",
+  "updatedAt": "2026-12-14T09:04:19.057Z",
   "sources": {
     "abs-boundaries": {
       "id": "abs-boundaries",
@@ -47,7 +47,7 @@
       "id": "vgv",
       "name": "Valuer-General Victoria median prices by suburb",
       "status": "ok",
-      "fetchedAt": "2026-11-15T23:58:22.375Z",
+      "fetchedAt": "2026-12-14T08:59:16.739Z",
       "asAt": "2026-03-31",
       "url": "https://discover.data.vic.gov.au/dataset/victorian-property-sales-report-median-house-by-suburb",
       "rows": 1436,
@@ -62,7 +62,7 @@
       "id": "homesvic",
       "name": "Homes Victoria Rental Report, moving annual rents by suburb",
       "status": "ok",
-      "fetchedAt": "2026-11-15T23:58:26.774Z",
+      "fetchedAt": "2026-12-14T08:59:35.726Z",
       "asAt": "2025-09-30",
       "url": "https://www.dffh.vic.gov.au/moving-annual-rent-suburb-september-quarter-2025-excel",
       "rows": 1275,
@@ -77,14 +77,14 @@
       "id": "abs-approvals",
       "name": "ABS Building Approvals by SA2 (monthly)",
       "status": "ok",
-      "fetchedAt": "2026-11-15T23:59:16.314Z",
-      "asAt": "2026-09-30",
+      "fetchedAt": "2026-12-14T09:00:08.817Z",
+      "asAt": "2026-10-31",
       "url": "https://data.api.abs.gov.au/rest/data/ABS,BA_SA2",
       "rows": 1621,
       "files": [
         "approvals-sal.csv"
       ],
-      "message": "12 months to 2026-09-30; {\"MEASURE\":\"1 (Number of dwelling units)\",\"SECTOR\":\"9 (Total Sectors)\",\"WORK_TYPE\":\"TOT (Total Work)\",\"BUILDING_TYPE\":\"100 (Total Residential)\",\"REGION_TYPE\":\"SA2 (Statistical Area Level 2)\",\"FREQ\":\"M (Monthly)\"}"
+      "message": "12 months to 2026-10-31; {\"MEASURE\":\"1 (Number of dwelling units)\",\"SECTOR\":\"9 (Total Sectors)\",\"WORK_TYPE\":\"TOT (Total Work)\",\"BUILDING_TYPE\":\"100 (Total Residential)\",\"REGION_TYPE\":\"SA2 (Statistical Area Level 2)\",\"FREQ\":\"M (Monthly)\"}"
     },
     "abs-population": {
       "id": "abs-population",
@@ -103,14 +103,14 @@
       "id": "vicmap-planning",
       "name": "Vicmap Planning zones and overlays",
       "status": "ok",
-      "fetchedAt": "2026-11-16T00:05:05.072Z",
-      "asAt": "2026-11-16",
+      "fetchedAt": "2026-12-14T09:04:18.660Z",
+      "asAt": "2026-12-14",
       "url": "https://opendata.maps.vic.gov.au/geoserver/wfs",
       "rows": 1621,
       "files": [
         "planning-sal.csv"
       ],
-      "message": "5240 zone and 39669 overlay polygons"
+      "message": "5243 zone and 39686 overlay polygons"
     },
     "ptv-gtfs": {
       "id": "ptv-gtfs",
@@ -159,14 +159,14 @@
       "id": "rba-rates",
       "name": "RBA housing lending rates (F6)",
       "status": "ok",
-      "fetchedAt": "2026-11-16T00:05:06.901Z",
-      "asAt": "30/09/2026",
+      "fetchedAt": "2026-12-14T09:04:19.057Z",
+      "asAt": "31/10/2026",
       "url": "https://www.rba.gov.au/statistics/tables/csv/f6-data.csv",
       "rows": 1,
       "files": [
         "rba-rate.json"
       ],
-      "message": "6.3% (Lending rates; Housing credit; New loans funded in the month; Investment; Variable-rate; Large institutions)",
+      "message": "6.5% (Lending rates; Housing credit; New loans funded in the month; Investment; Variable-rate; Large institutions)",
       "version": 2
     }
   }
