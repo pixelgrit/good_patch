@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:04:19.057Z",
+  "updatedAt": "2026-12-20T23:47:05.723Z",
   "sources": {
     "abs-boundaries": {
       "id": "abs-boundaries",
@@ -90,7 +90,7 @@
       "id": "abs-population",
       "name": "ABS Estimated Resident Population by SA2 (annual)",
       "status": "ok",
-      "fetchedAt": "2026-10-17T05:08:42.511Z",
+      "fetchedAt": "2026-12-20T23:37:11.173Z",
       "asAt": "2025-06-30",
       "url": "https://data.api.abs.gov.au/rest/data/ABS,ABS_ANNUAL_ERP_ASGS2021",
       "rows": 1620,
@@ -116,21 +116,21 @@
       "id": "ptv-gtfs",
       "name": "PTV GTFS Schedule (tram, metro and V/Line train)",
       "status": "ok",
-      "fetchedAt": "2026-11-23T01:00:59.597Z",
-      "asAt": "2026-11-23",
+      "fetchedAt": "2026-12-20T23:37:51.933Z",
+      "asAt": "2026-12-20",
       "url": "https://opendata.transport.vic.gov.au/dataset/3f4e292e-7f8a-4ffe-831f-1953be0fe448/resource/8af7737c-5c9e-4022-aa98-911aa04370a7/download/gtfs.zip",
-      "rows": 2050,
+      "rows": 2963,
       "files": [
         "transport-lines.geojson",
         "transport-stops.geojson"
       ],
-      "message": "93 route shapes, 1957 stops",
+      "message": "92 route shapes, 2871 stops",
       "version": 2
     },
     "vicmap-admin": {
       "id": "vicmap-admin",
       "name": "Vicmap Admin council and postcode areas",
-      "status": "ok",
+      "status": "failed",
       "fetchedAt": "2026-10-17T05:07:10.937Z",
       "asAt": "2026-10-17",
       "url": "https://opendata.maps.vic.gov.au/geoserver/wfs",
@@ -138,21 +138,21 @@
       "files": [
         "admin-sal.csv"
       ],
-      "message": "70 council and 514 postcode polygons (fields lga_name, postcode)",
+      "message": "HTTP 504 for https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform%3Alga_polygon&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=5000&CQL_FILTER=BBOX%28geom%2C-38.90958%2C143.07212%2C-36.35536%2C146.81312%29",
       "version": 2
     },
     "wikipedia": {
       "id": "wikipedia",
       "name": "Wikipedia locality summaries",
       "status": "ok",
-      "fetchedAt": "2026-10-17T05:36:16.005Z",
-      "asAt": "2026-10-17",
+      "fetchedAt": "2026-12-20T23:47:05.723Z",
+      "asAt": "2026-12-20",
       "url": "https://en.wikipedia.org",
-      "rows": 1190,
+      "rows": 1182,
       "files": [
         "wikipedia-sal.json"
       ],
-      "message": "1190 of 1621 localities",
+      "message": "1182 of 1621 localities",
       "version": 2
     },
     "rba-rates": {
